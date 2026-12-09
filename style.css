@@ -6,7 +6,14 @@
     box-sizing: border-box;
 }
 
-body {
+a{
+    text-decoration: none;
+    display: inline-block
+}
+body{
+    background: linear-gradient(135deg, #1e1e2f, #2b1055);
+}
+main {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -14,7 +21,6 @@ body {
     align-items: center;
     gap: 30px;
 
-    background: linear-gradient(135deg, #1e1e2f, #2b1055);
 
     font-family: Arial, sans-serif;
     overflow: hidden;
@@ -23,6 +29,10 @@ body {
 h1{
     font-family: 'Press Start 2P', cursive;
     color:#00e5ff;
+}
+
+nav{
+    font-family: 'Press Start 2P', cursive;
 }
 
 /* Carte Pokémon */
@@ -116,6 +126,53 @@ h1{
 
 #btn:active {
     transform: scale(0.95);
+}
+
+/*Margin/Padding/Gap*/
+.gap32{
+    gap:32px;
+}
+.ml64{
+    margin-left: 64px;
+}
+.mr64{
+    margin-right: 64px;
+}
+.pbt32{
+    padding: 16px 0 16px 0;
+}
+/*Flexbox mise en page*/
+.container{
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.around{
+    justify-content: space-around;
+}
+.between{
+    justify-content: space-between;
+}
+
+.aligncenter{
+    align-items: center;
+}
+
+/*Stylisation de texte*/
+
+.txtwhite{
+    color: white;
+}
+
+/*Boite*/
+.logo{
+    width: 80px;
+    height: 80px;
 }
 
 /* Animation flottante */

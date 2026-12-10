@@ -50,6 +50,10 @@ font-family: 'Press Start 2P', cursive;
     display: flex;
     flex-wrap: wrap;
 }
+
+.dib{
+    display:inline-block;
+}
 /*Justify,Align*/
 .justifycenter{
     justify-content: center;

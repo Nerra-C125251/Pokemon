@@ -26,7 +26,9 @@ liste.forEach(pokemon=>{
     let template= `<div class="pokemon-card flex gap32">
             <img src="${pokemon.sprites.regular}" alt="">
             <h3>${pokemon.name.fr}</h3>
-            <p class="flex around">${type1} ${type2}</p>
+            <div class="flex around dib">
+            <div>${type1}</div><div>${type2}</div>
+            </div>
         </div>`
         section.innerHTML += template
 })

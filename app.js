@@ -28,7 +28,7 @@ btn.addEventListener("click", () => {
         ///Alors
         .then(data => {
             console.log(data)
-            affichePokemon(data)
+            affichePokedex(data)
         })
 })
 /*-------------------------------------------------------- */
@@ -49,7 +49,7 @@ resetBtn.addEventListener("click", () => {
 //Paramètre: pokemon
 //retour: Rien
 
-function affichePokemon(pokemon) {
+function affichePokedex(pokemon) {
     //je récupère la balise div avec l'id pokemon-card
     let carte = document.querySelector(".pokemon-card")
     //remettre la section à 0

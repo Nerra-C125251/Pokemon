@@ -1,6 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 body{
     background: linear-gradient(135deg, #5a4520, #ffa200);
+    max-width: 1500px;
+    margin-left: auto;
+    margin-right: auto;
 }
 main{
     min-height: 100vh;
@@ -26,7 +29,21 @@ font-family: 'Press Start 2P', cursive;
     color: white;
 }
 
+/*----GAP/PADDING/MARGIN----*/
+.pb32{
+    padding-bottom: 32px;
+}
+.gap32{
+    gap: 32px;
+}
+
 /*----Flex box mise en page----*/
+/*Container*/
+.container{
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
 
 /*Flex*/
 .flex{
@@ -77,6 +94,8 @@ font-family: 'Press Start 2P', cursive;
 /* Image du Pokémon */
 .pokemon-card img {
     width: 220px;
+    height: 220px;
+margin-left: 40px;
     image-rendering: pixelated;
 
     filter: drop-shadow(0 0 15px rgba(255,255,255,0.5));

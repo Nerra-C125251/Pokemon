@@ -23,10 +23,10 @@ liste.forEach(pokemon=>{
     let type1 = pokemon.types?.[0]?.name ?? "";
     let type2 = pokemon.types?.[1]?.name ?? "";
     let sprite = pokemon.sprites?.regular ?? "";
-    let template= `<div class="pokemon-card flex">
+    let template= `<div class="pokemon-card flex gap32">
             <img src="${pokemon.sprites.regular}" alt="">
             <h3>${pokemon.name.fr}</h3>
-            <p>${type1} ${type2}</p>
+            <p class="flex around">${type1} ${type2}</p>
         </div>`
         section.innerHTML += template
 })
